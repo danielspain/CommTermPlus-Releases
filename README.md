@@ -1,8 +1,8 @@
-# WinModemPro
+# CommTermPlus
 
-WinModemPro is a free Windows communications terminal in the spirit of the classic BBS-era programs.
+CommTermPlus is a free communications terminal in the spirit of the classic BBS-era programs. It was previously called WinModemPro.
 
-**[Download WinModemPro](https://github.com/danielspain/WinModemPro-Releases/releases)**
+**[Download CommTermPlus](https://github.com/danielspain/CommTermPlus-Releases/releases)**
 
 ## Features
 
@@ -21,7 +21,7 @@ You need 64-bit Windows 10 or 11. Nothing else needs to be installed.
 
 1. Download the zip file from the latest release.
 2. Extract it to a folder.
-3. Run `WinModemPro.exe`.
+3. Run the program. Releases up to 0.2.0 were published as WinModemPro, so the file in those downloads is `WinModemPro.exe`.
 
 The program is not code signed yet, so Windows SmartScreen may show a warning. To continue, choose **More info**, then **Run anyway**. Each release lists a SHA-256 checksum that you can use to verify your download.
 
@@ -29,6 +29,6 @@ The release includes `Scripting-Guide.md`, which covers the Lua and JavaScript c
 
 ## License
 
-WinModemPro is freeware and is not open source. This repository holds downloads only. See [LICENSE.txt](LICENSE.txt) and [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
+CommTermPlus is freeware and is not open source. This repository holds downloads only. See [LICENSE.txt](LICENSE.txt) and [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
 
-WinModemPro is an independent project and is not affiliated with the makers or owners of QmodemPro.
+CommTermPlus is an independent project and is not affiliated with the makers or owners of QmodemPro.
